@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MLflow (Crucial: do not upload your local experiment runs)
+mlruns/
+mlruns.db
+
+# Data & Models (Large files)
+data/
+*.csv
+*.parquet
+# Only ignore models if you are pulling them from the registry
+# models/ 
+
+# Testing & IDE
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+
+# Docker
+.dockerignore
