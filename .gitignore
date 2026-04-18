@@ -6,6 +6,8 @@ venv/
 .env
 
 # MLflow (Crucial: do not upload your local experiment runs)
+mlartifacts/
+mlflow.db
 mlruns/
 mlruns.db
 
